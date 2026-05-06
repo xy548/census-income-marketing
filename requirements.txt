@@ -1,0 +1,10 @@
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+catboost
+lightgbm
+xgboost
+kmodes
+joblib

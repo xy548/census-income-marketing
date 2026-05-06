@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+
+# Data and generated artifacts
+outputs/
+*.cbm
+*.pkl
+*.joblib
+*.json
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
